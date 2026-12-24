@@ -13,4 +13,4 @@ The API sends the photo to the Anthropic API, which reads the label and returns 
 
 ## Architecture
 
-See [docs/architecture](docs/architecture/readme.md) for the C4 diagrams, how a scan works and key decisions.
+See [docs/architecture](docs/architecture/README.md) for the C4 diagrams, how a scan works and key decisions.
